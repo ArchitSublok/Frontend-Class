@@ -1,6 +1,5 @@
 import './Navbar.css';
 
-
 export function Navbar({ searchQuery, onSearchChange }) {
   return (
     <nav className="navbar">
